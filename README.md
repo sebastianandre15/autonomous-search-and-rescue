@@ -10,6 +10,20 @@ This project implements an autonomous disaster response robot in Webots that:
 
 ---
 
+### Project Demonstration
+
+[Watch the final demonstration video](media/final_demo.mp4)
+
+### Technical
+
+The accompanying technical report details the algorithms,
+mathematical foundations, experimental evaluation and
+limitations of the system.
+
+[View Technical Report (PDF)](docs/technical_report.pdf)
+
+---
+
 ### Team Members
 
 - **Abdulmajeed Alanazi** – Localisation & Mapping (SLAM)  
