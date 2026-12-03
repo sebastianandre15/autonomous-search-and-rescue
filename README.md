@@ -10,9 +10,13 @@ This project implements an autonomous disaster response robot in Webots that:
 
 ---
 
-### Project Demonstration
+## Project Demonstration
 
-[Watch the final demonstration video](media/final_demo.mp4)
+The final demonstration showcases the autonomous search and rescue
+robot in Webots, including navigation, obstacle avoidance, mapping
+and survivor detection.
+
+[Watch the final demonstration on YouTube](https://youtu.be/rJMIPLEefRc)
 
 ### Technical
 
